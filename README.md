@@ -26,11 +26,11 @@ Look for:
 - Common customer complaints and frustrations.
 - Opportunities to improve existing products.
 - Underserved customer needs.
-- 
+  
 The goal is simple: Find a problem worth solving before investing time in product creation.
 
 2. Use Claude AI to Create Digital Products
-3. 
+   
 Artificial intelligence can significantly simplify the product development process.
 
 Claude AI can help brainstorm product concepts, organize information, develop content, and assist with creating digital product materials.
